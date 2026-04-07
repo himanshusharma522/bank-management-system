@@ -1,6 +1,0 @@
-INDEX VERSION 1.134+D:\HIMANSHU  QSPIDERS\Java project by Debasis sir\.metadata\.plugins\org.eclipse.jdt.core
-840508476.index
-771025706.index
-1865797976.index
-125644172.index
-4243003517.index
